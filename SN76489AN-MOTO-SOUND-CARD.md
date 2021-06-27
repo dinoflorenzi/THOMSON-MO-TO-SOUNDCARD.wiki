@@ -8,5 +8,6 @@ U3,U1,U6 decode addresses to generate the proper chip select. The chip select la
 Because of some mistakes, this built version has cuttracks and jumpers.
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20210108_192748.jpg)
 [VIDEO DEMO](https://youtu.be/jwwajrNp9Ts)
+![](https://img.youtube.com/vi/jwwajrNp9Ts/0.jpg)
 ## First card prototype
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20201115_202511.jpg)
