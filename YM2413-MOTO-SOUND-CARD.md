@@ -5,4 +5,4 @@
 
 ### first built version
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/IMG_20210620_180053.jpg)
-![](https://youtube/geExWvHt7_U/0.jpg)
+![](https://youtu.be/geExWvHt7_U/0.jpg)
