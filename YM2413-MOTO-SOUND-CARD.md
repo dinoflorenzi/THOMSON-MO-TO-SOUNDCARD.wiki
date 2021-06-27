@@ -1,5 +1,5 @@
 # WORKING MODE
-U3,U1,U16 decode addresses to generate the proper chip select. The chip select enables data bus on the U4 output and U5(sound chip) to start writing data bus to the proper register.
+U3,U1,U16 decode addresses to generate the proper chip select. The chip select enables data bus on the U4 output and on U5 input(sound chip) to start writing data bus to the proper register.
 ### SCHEMATIC
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/YM2413_MOTO.jpg)
 ### 3D CARD VIEW
