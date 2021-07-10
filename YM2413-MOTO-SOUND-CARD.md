@@ -2,6 +2,8 @@
 U3,U1,U16 decode addresses to generate the proper chip select. The chip select enables data bus to the U4 output and U5 (sound chip) starts writing data bus to the proper register.
 ### SCHEMATIC
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/YM2413_MOTO.jpg)
+### LAST BUILT VERSION
+![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/YM2413_REV1.jpg)
 ### 3D CARD VIEW
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/YM2413_MOTO_3D.jpg)
 ### first built version
