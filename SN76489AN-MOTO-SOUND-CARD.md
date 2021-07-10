@@ -1,7 +1,9 @@
 # WORKING MODE
 U3,U1,U6 decode addresses to generate the proper chip select. The chip select latches data bus on the U4 output till U5(sound chip) completes reading process. U2,U1, Y1 generate the sound chip clock that is enabled by U7 at the first chip select and disabled by the master reset. This is was necessary because at power on the SN76489AN starts immediately generating the default sound. The led light on when sound chip is enable. 
-## LAST UNBUILT SCHEMATIC VERSION
+## LAST SCHEMATIC VERSION
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/SN76489_MOTO.png)
+## LAST VERSION BUILT
+![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/sn76489_REV2.jpg)
 ## 3D CARD VIEW
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/SN76489_MOTO_3D.jpg)
 ## first version built
