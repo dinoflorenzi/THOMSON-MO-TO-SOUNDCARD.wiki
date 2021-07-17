@@ -9,5 +9,9 @@ U3,U1,U16 decode addresses to generate the proper chip select. The chip select e
 ### first built version
 Because of some mistakes, this built version has cuttracks and jumpers.
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/IMG_20210620_180053.jpg)
-[Demo video](https://youtu.be/geExWvHt7_U)
+[Demo video1](https://youtu.be/geExWvHt7_U)
 ![](https://img.youtube.com/vi/geExWvHt7_U/0.jpg)
+[Demo video2]
+(https://youtu.be/6NuiyjEtqzI)
+![]
+(https://img.youtube.com/vi/6NuiyjEtqzI/0.jpg)
