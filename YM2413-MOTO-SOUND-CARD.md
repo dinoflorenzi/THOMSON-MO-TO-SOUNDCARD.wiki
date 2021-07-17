@@ -1,5 +1,7 @@
 # WORKING MODE
-U3,U1,U16 decode addresses to generate the proper chip select. The chip select enables data bus to the U4 output and U5 (sound chip) starts writing data bus to the proper register.
+U3,U1,U16 decode addresses to generate the proper chip select.
+The J3 junper set the device address to $a7fc/fd or $a7fe/ff for MO series and to $e7fc/fd or $e7fe/ff for TO series computers.
+The chip select enables data bus to the U4 output and U5 (sound chip) starts writing data bus to the proper register.
 ### SCHEMATIC
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/YM2413/YM2413_MOTO.jpg)
 ### LAST BUILT VERSION
