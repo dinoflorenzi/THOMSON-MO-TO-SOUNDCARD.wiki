@@ -12,5 +12,4 @@ Because of some mistakes, this built version has cuttracks and jumpers.
 [Demo video1](https://youtu.be/geExWvHt7_U)
 ![](https://img.youtube.com/vi/geExWvHt7_U/0.jpg)
 [Demo video2](https://youtu.be/6NuiyjEtqzI)
-![]
-(https://img.youtube.com/vi/6NuiyjEtqzI/0.jpg)
+![](https://img.youtube.com/vi/6NuiyjEtqzI/0.jpg)
