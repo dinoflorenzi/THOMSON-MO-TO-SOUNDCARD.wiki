@@ -11,7 +11,9 @@ U2,U1, Y1 generate the sound chip clock that is enabled by U7 at the first chip 
 ## first version built
 Because of some mistakes, this built version has cuttracks and jumpers.
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20210108_192748.jpg)
+
 [TO8 VIDEO DEMO](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/adnz.mp4)
+
 [VIDEO DEMO](https://youtu.be/jwwajrNp9Ts)
 ![](https://img.youtube.com/vi/jwwajrNp9Ts/0.jpg)
 ## First card prototype
