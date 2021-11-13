@@ -14,6 +14,8 @@ Because of some mistakes, this built version has cuttracks and jumpers.
 
 [TO8 VIDEO DEMO](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/adnz.mp4)
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/Screenshot_20211113-132706.png)
+<video src="https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/adnz.mp4" controls="controls" style="max-width: 730px;">
+</video>
 
 [VIDEO DEMO](https://youtu.be/jwwajrNp9Ts)
 ![](https://img.youtube.com/vi/jwwajrNp9Ts/0.jpg)
