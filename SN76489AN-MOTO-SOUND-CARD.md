@@ -18,3 +18,5 @@ Because of some mistakes, this built version has cuttracks and jumpers.
 [![VIDEO DEMO](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/6190174954979-fbutube-68747470733a2f2f696d672e796f75747562652e636f6d2f76692f6a7777616a724e703954732f302e6a7067.jpg)](https://youtu.be/jwwajrNp9Ts)
 ## First prototype card
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20201115_202511.jpg)
+
+<img src="https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/COMMON/IMG_3648.JPG" width=30%>
