@@ -12,7 +12,7 @@ U2,U1, Y1 generate the sound chip clock that is enabled by U7 at the first chip 
 
 Because of some mistakes, this built version has cuttracks and jumpers.
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20210108_192748.jpg)
-[![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/Screenshot_20211113-132706.png)](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/adnz.mp4)
+[![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/Screenshot_20211113-132706.png)](https://video-mxp1-1.xx.fbcdn.net/v/t42.1790-2/244743468_735484564520813_3305156095287614883_n.mp4?_nc_cat=105&amp;ccb=1-5&amp;_nc_sid=985c63&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InN2ZV9zZCJ9&amp;_nc_ohc=2_f0q0SRAx8AX-ZBLwy&amp;tn=Eidez7NNc7iUrLet&amp;_nc_ht=video-mxp1-1.xx&amp;oh=fe08a66e29e9fb3309bf5d878344013c&amp;oe=61903146)
 [![](https://img.youtube.com/vi/jwwajrNp9Ts/0.jpg)](https://youtu.be/jwwajrNp9Ts)
 ## First prototype card
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/IMG_20201115_202511.jpg)
