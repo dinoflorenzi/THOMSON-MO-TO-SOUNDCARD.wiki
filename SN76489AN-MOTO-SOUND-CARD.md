@@ -4,13 +4,14 @@ J2 jumper set the device address to $a7fe or $a7ff for MO series and to $e7fe or
 U2,U1, Y1 generate the sound chip clock that is enabled by U7 at the first chip select and disabled by the master reset. This is was necessary because at power on the SN76489AN starts immediately generating the default sound. The led light on when sound chip is enable. 
 ## LAST SCHEMATIC VERSION
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/SN76489_MOTO.png)
-## TEST PROGRAM
-In [SOFTWARE](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/tree/main/SN76489AN/SOFTWARE) folder you can download a MO/TO test program. The result must be like the video below.
-https://youtu.be/IMvVPOscqNE
 ## LAST VERSION BUILT
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/sn76489_REV2.jpg)
 ## 3D CARD VIEW
 ![](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/blob/main/SN76489AN/SN76489_MOTO_3D.jpg)
+## TEST PROGRAM
+In [SOFTWARE](https://github.com/dinoflorenzi/THOMSON-MO-TO-SOUNDCARD/tree/main/SN76489AN/SOFTWARE) folder you can download a MO/TO test program. The result must be like the video below.
+https://youtu.be/IMvVPOscqNE
+
 ## first version built
 
 Because of some mistakes, this built version has cuttracks and jumpers.
